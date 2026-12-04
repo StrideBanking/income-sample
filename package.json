@@ -1,0 +1,16 @@
+{
+  "name": "stridebanking-income-sample",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Income Sample: Fullstack Bank Income, Payslip/HR Documents, Liabilities & Financing Eligibility",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env index.mjs",
+    "server": "node --env-file-if-exists=.env server/server.js",
+    "client": "npm --prefix client start",
+    "client:build": "npm --prefix client run build"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

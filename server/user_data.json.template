@@ -1,0 +1,8 @@
+{
+  "liabilitiesConsentId": null,
+  "incomeConsentId": null,
+  "liabilities": null,
+  "bankIncome": null,
+  "documentIncomes": [],
+  "webhookEvents": []
+}
