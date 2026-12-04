@@ -1,6 +1,6 @@
 # StrideBanking — Income Verification Sample
 
-Full-stack **Income Verification & Financing Eligibility** sample app inspired by `plaid/income-sample` and powered by StrideBanking (`/v1/income/*` & `/v1/liabilities`).
+Full-stack **Income Verification & Financing Eligibility** sample app powered by **StrideBanking** (`/v1/income/*` & `/v1/liabilities`).
 
 ## Architecture
 - **`client/`**: React + TypeScript + Vite + Tailwind CSS v4 + `@stridebanking/react` (port `3005`)
